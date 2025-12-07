@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Delicacy by susie Banana Bread recipe </title>
+    
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Georgia', serif; 
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 850px; /* Slightly wider for a modern feel */
+            padding: 20px;
+            background-color: #fcfcfc;
+            color: #333;
+        }
+
+        /* Headings */
+        h1 {
+            font-family: 'Helvetica Neue', sans-serif;
+            color: #795548;
+            text-align: center;
+            border-bottom: 3px solid #bcaaa4;
+            padding-bottom: 15px;
+            margin-top: 0;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #8d6e63;
+            margin-top: 35px;
+            border-left: 6px solid #ffcc80; 
+            padding-left: 15px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        /* Images */
+        .recipe-image {
+            width: 100%;
+            height: auto;
+            max-height: 350px; /* Set a maximum height for large images */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            margin: 20px 0;
+            border-radius: 8px; /* Rounded corners for a softer look */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Lists (Ingredients and Instructions) */
+        ul, ol {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 10px;
+        }
+
+        #instructions ol {
+            counter-reset: instruction-step;
+        }
+        
+        #instructions li {
+            font-weight: 500;
+            list-style: none; /* Remove default list number */
+            position: relative;
+        }
+
+        /* Custom Numbering for Instructions */
+        #instructions li::before {
+            counter-increment: instruction-step;
+            content: counter(instruction-step);
+            background-color: #ffcc80; /* Yellow circle */
+            color: #333;
+            font-weight: bold;
+            display: inline-block;
+            width: 25px;
+            height: 25px;
+            line-height: 25px;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 10px;
+            position: absolute;
+            left: -35px;
+            top: 0;
+        }
+        
+        /* Nested Ingredient List Style */
+        #ingredients ul ul {
+            padding-left: 0;
+        }
+
+        #ingredients ul ul li {
+            list-style-type: disc;
+            font-weight: normal;
+            color: #555;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+
+        /* Table (Overview) Styling */
+        table {
+            width: 100%;
+            border: 2px solid #ffcc80;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ffe0b2;
+            color: #333;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        
+        /* Footer Style */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 1px solid #ccc;
+            background-color: #eeeeee;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Delicacy by susie banana bread recipe</h1>
+        <p>This recipe is simple, uses basic pantry staples, and is designed for a moist crumb.</p>
+    </header>
+
+    <section id="overview">
+        <h2>✨ Recipe Overview</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Prep Time</th>
+                    <th>Bake Time</th>
+                    <th>Total Time</th>
+                    <th>Yield</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10 minutes</td>
+                    <td>60–65 minutes</td>
+                    <td>1 hour 15 minutes</td>
+                    <td>1 standard loaf (10-12 slices)</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+    </section>
+
+    <section id="ingredients">
+        <h2>🥣 Ingredients</h2>
+        <p>Ensure your bananas are very ripe—this is key for moisture and flavor!</p>
+            <li>Dry Ingredients:</li>
+            <ul>
+                <li>2 cups all-purpose flour</li>
+                <li>1 teaspoon baking soda</li>
+                <li>1/2 teaspoon salt</li>
+                <li>1/2 teaspoon ground cinnamon (optional)</li>
+            </ul>
+            <li>Wet Ingredients:</li>
+            <ul>
+                <li>3 very ripe medium bananas, mashed</li>
+                <li>1/2 cup (1 stick) unsalted butter, melted</li>
+                <li>3/4 cup granulated sugar</li>
+                <li>1 large egg, beaten</li>
+                <li>1 teaspoon vanilla extract</li>
+                <li>2 tablespoons milk (any kind)</li>
+            </ul>
+            <li>Optional Mix-ins:</li>
+            <ul>
+                <li>1/2 cup chopped walnuts or pecans</li>
+                <li>1/2 cup chocolate chips</li>
+            </ul>
+        </ul>
+        <hr>
+    </section>
+
+    <section id="instructions">
+        <h2>👩‍🍳 Instructions</h2>
+
+        <ol>
+            <li>Preheat and Prep: Preheat your oven to 350°F (175°C) . Grease and flour a 9x5-inch loaf pan, or line it with parchment paper.</li>
+            <li>Combine Dry Ingredients: In a medium bowl, whisk together the flour, baking soda, salt, and cinnamon (if using). Set aside.</li>
+            <li>Mix Wet Ingredients: In a large bowl, mash the ripe bananas until they are mostly smooth with a few small lumps remaining. Stir in the melted butter, sugar, beaten egg, vanilla extract, and milk until well combined.</li>
+            <li>Combine Everything: Pour the dry ingredients into the wet ingredients. Mix until just combined. Do not overmix; a few streaks of flour are okay, as overmixing develops the gluten and can make the bread tough.</li>
+            <li>Add Mix-ins (Optional): Gently fold in any nuts or chocolate chips, if desired.</li>
+            <li>Bake: Pour the batter into the prepared loaf pan. Bake for 60 to 65 minutes, or until a toothpick inserted into the center comes out clean. If the top starts to brown too quickly, loosely tent it with aluminum foil.</li>
+            <li>Cool: Let the loaf cool in the pan for 10 minutes before carefully transferring it to a wire rack to cool completely.</li>
+            <li>Serve: Slice and enjoy! Store leftovers in an airtight container at room temperature for up to 3 days.</li>
+        </ol>
+    </section>
+
+    <footer>
+    </footer>
+
+</body>
+</html>
